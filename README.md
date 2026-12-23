@@ -23,7 +23,7 @@
 | `2.2.led.py` | CircuitPython |
 | `2.3.4.py` | CircuitPython |
 | `2.4.3.py` | CircuitPython |
-| `3.1.3.py` / `3.1.3.left.py` / `3.1.3.right.py` | CircuitPython(左右分割キーボードの左手側・右手側) |
+| `3.1.3.left.py` / `3.1.3.right.py` | CircuitPython(左右分割キーボードの左手側・右手側) |
 | `3.2.4.py` | CircuitPython |
 | `3.3.4.py` | CircuitPython |
 | `9.6.config.h` / `9.6.halconf.h` / `9.6.mcuconf.h` | QMK Firmwareの設定ファイル |
