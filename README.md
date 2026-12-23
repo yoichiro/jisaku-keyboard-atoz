@@ -19,7 +19,7 @@
 
 | ファイル | 種類 |
 | --- | --- |
-| `2.2.py` / `2.2.score.py` | Python |
+| `2.2.score.py` | Python |
 | `2.2.led.py` | CircuitPython |
 | `2.3.4.py` | CircuitPython |
 | `2.4.3.py` | CircuitPython |
